@@ -6,7 +6,7 @@ int main() {
 
     int x = 10, y = 5;
 
-    printf("=== Calculatrice suuper ===\n\n");
+    printf("=== Calculatrice acide ===\n\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     // Test des operations
